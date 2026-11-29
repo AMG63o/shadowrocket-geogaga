@@ -16,7 +16,7 @@
     },
     "geogaga-client-flavor-geoip": {
       "files": 2,
-      "rules": 88577
+      "rules": 88651
     },
     "geogaga-client-flavor-geosite": {
       "files": 3,
@@ -24,7 +24,7 @@
     },
     "hydraponique-roscomvpn-geoip-geoip": {
       "files": 3,
-      "rules": 43231
+      "rules": 43305
     },
     "hydraponique-roscomvpn-geosite-geosite": {
       "files": 24,
@@ -36,15 +36,15 @@
     },
     "runetfreedom-russia-v2ray-rules-dat-geoip": {
       "files": 266,
-      "rules": 1216666
+      "rules": 1216673
     },
     "runetfreedom-russia-v2ray-rules-dat-geosite": {
       "files": 1568,
-      "rules": 3758556
+      "rules": 3758599
     }
   },
   "source_directories": 10,
   "generated_files": 3770,
   "nonempty_files": 3770,
-  "generated_rules": 7025766
+  "generated_rules": 7025964
 }
