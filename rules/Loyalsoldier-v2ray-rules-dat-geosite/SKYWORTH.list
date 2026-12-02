@@ -1,0 +1,11 @@
+# GeoGaGa -> Shadowrocket RULE-SET
+# Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/SKYWORTH.LST
+# Source branch: lists
+# Generated automatically.
+DOMAIN-SUFFIX,skyworth.com
+DOMAIN-SUFFIX,skyworthbox.com
+DOMAIN-SUFFIX,skyworthdigital.com
+DOMAIN-SUFFIX,skyworthiot.com
+DOMAIN-SUFFIX,xiaopaitech.com
+DOMAIN-SUFFIX,coocaa.com
+DOMAIN-SUFFIX,coocaatv.com
