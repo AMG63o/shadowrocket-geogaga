@@ -4,11 +4,12 @@
 # Generated automatically.
 DOMAIN,edu.tinkoff.ru
 DOMAIN,education.tbank.ru
-DOMAIN-SUFFIX,novikom.ru
-DOMAIN-SUFFIX,tinkoffjournal.ru
+DOMAIN-SUFFIX,norvikbank.ru
+DOMAIN-SUFFIX,jfn.su
 DOMAIN-SUFFIX,alfabank.st
-DOMAIN-SUFFIX,alfa.me
+DOMAIN-SUFFIX,alfadirect.ru
 DOMAIN-SUFFIX,myapelsin.ru
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,bank131.com
 DOMAIN-SUFFIX,bank131.ru
 DOMAIN-SUFFIX,isnbank.ru
@@ -95,7 +96,7 @@ DOMAIN-SUFFIX,asia-pay.ru
 DOMAIN-SUFFIX,best2pay.net
 DOMAIN-SUFFIX,koronapay.com
 DOMAIN-SUFFIX,moneta.ru
-DOMAIN-SUFFIX,nspk.ru
+DOMAIN-SUFFIX,novobank.ru
 DOMAIN-SUFFIX,rbsgate.com
 DOMAIN-SUFFIX,rbsuat.com
 DOMAIN-SUFFIX,rncoluminis.ru
@@ -119,7 +120,7 @@ DOMAIN-SUFFIX,autofinancebank.ru
 DOMAIN-SUFFIX,autokreditbank.ru
 DOMAIN-SUFFIX,avangard.ru
 DOMAIN-SUFFIX,aversbank.ru
-DOMAIN-SUFFIX,ns-bank.ru
+DOMAIN-SUFFIX,bancaintesa.ru
 DOMAIN-SUFFIX,bank-arzamas.ru
 DOMAIN-SUFFIX,bank-hlynov.ru
 DOMAIN-SUFFIX,bankermak.ru
@@ -179,10 +180,10 @@ DOMAIN-SUFFIX,mvs-bank.ru
 DOMAIN-SUFFIX,nico-bank.ru
 DOMAIN-SUFFIX,nipbank.ru
 DOMAIN-SUFFIX,noosferabank.ru
-DOMAIN-SUFFIX,norvikbank.ru
-DOMAIN-SUFFIX,alfadirect.ru
+DOMAIN-SUFFIX,rosbank-capital.ru
 DOMAIN-SUFFIX,alfabank.ru
-DOMAIN-SUFFIX,bancaintesa.ru
+DOMAIN-SUFFIX,nspk.ru
+DOMAIN-SUFFIX,ns-bank.ru
 DOMAIN-SUFFIX,nskbl.ru
 DOMAIN-SUFFIX,okbank.ru
 DOMAIN-SUFFIX,orbank.ru
@@ -277,7 +278,7 @@ DOMAIN-SUFFIX,gosdolgi.ru
 DOMAIN-SUFFIX,it-katok.ru
 DOMAIN-SUFFIX,it-picnic.ru
 DOMAIN-SUFFIX,it-piknik.ru
-DOMAIN-SUFFIX,jfn.su
+DOMAIN-SUFFIX,novikom.ru
 DOMAIN-SUFFIX,jira-tcsbank.ru
 DOMAIN-SUFFIX,jump.taxi
 DOMAIN-SUFFIX,jumpwork.ru
@@ -295,7 +296,7 @@ DOMAIN-SUFFIX,rbcollect.ru
 DOMAIN-SUFFIX,rbcredit.ru
 DOMAIN-SUFFIX,rf-sim-mobile.ru
 DOMAIN-SUFFIX,rosbank-auto.ru
-DOMAIN-SUFFIX,rosbank-capital.ru
+DOMAIN-SUFFIX,alfa.me
 DOMAIN-SUFFIX,rosbank-credit.com
 DOMAIN-SUFFIX,rosbank-dom.ru
 DOMAIN-SUFFIX,rosbank-leasing.ru
@@ -341,7 +342,7 @@ DOMAIN-SUFFIX,tinkoff.ru
 DOMAIN-SUFFIX,tinkoffcapital.ru
 DOMAIN-SUFFIX,tinkoffinsurance.ru
 DOMAIN-SUFFIX,tinkoffinsurancefuture.ru
-DOMAIN-SUFFIX,novobank.ru
+DOMAIN-SUFFIX,tinkoffjournal.ru
 DOMAIN-SUFFIX,tinkoffmobile.com
 DOMAIN-SUFFIX,tinsurance.ru
 DOMAIN-SUFFIX,tinsurancefuture.ru
