@@ -3,4 +3,4 @@
 # Source branch: lists
 # Generated automatically.
 DOMAIN-SUFFIX,okaapps.com
-DOMAIN-REGEX,^(.+\.)*zh\.okaapps\.com$
+DOMAIN-SUFFIX,zh.okaapps.com
