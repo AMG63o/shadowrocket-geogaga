@@ -2,8 +2,8 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/DUOLINGO.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,duolingo.com
-DOMAIN-SUFFIX,duolingo.cn
 DOMAIN-SUFFIX,ads-api.duolingo.com
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
+DOMAIN-SUFFIX,duolingo.cn
+DOMAIN-SUFFIX,duolingo.com
 DOMAIN-SUFFIX,metrics.duolingo.com

@@ -2,5 +2,5 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/OP.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN,opgg-static.akamaized.net
 DOMAIN-SUFFIX,op.gg
+DOMAIN,opgg-static.akamaized.net

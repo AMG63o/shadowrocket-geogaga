@@ -2,9 +2,9 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/HUOBI.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,htx.com
 DOMAIN-SUFFIX,hbabit.com
 DOMAIN-SUFFIX,hbfile.net
+DOMAIN-SUFFIX,htx.com
 DOMAIN-SUFFIX,huobi.com
 DOMAIN-SUFFIX,huobi.me
 DOMAIN-SUFFIX,huobi.pro

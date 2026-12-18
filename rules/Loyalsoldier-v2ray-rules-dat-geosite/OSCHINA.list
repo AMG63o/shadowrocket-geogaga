@@ -2,8 +2,8 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/OSCHINA.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,oschina.net
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
 DOMAIN-SUFFIX,giteeusercontent.com
 DOMAIN-SUFFIX,moark.com
+DOMAIN-SUFFIX,oschina.net

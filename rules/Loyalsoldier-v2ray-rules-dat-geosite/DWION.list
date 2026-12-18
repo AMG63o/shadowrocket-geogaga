@@ -2,17 +2,17 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/DWION.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,fastcdn.com
-DOMAIN-SUFFIX,tlgslb.cn
+DOMAIN-SUFFIX,acadn.cn
+DOMAIN-SUFFIX,acadn.com
 DOMAIN-SUFFIX,bbbcdns.com
 DOMAIN-SUFFIX,dlgslb.cn
 DOMAIN-SUFFIX,dlgslb.net
 DOMAIN-SUFFIX,dwion.com
+DOMAIN-SUFFIX,fastcdn.com
+DOMAIN-SUFFIX,fastcdn.com.cn
 DOMAIN-SUFFIX,flxdns.cn
-DOMAIN-SUFFIX,acadn.cn
-DOMAIN-SUFFIX,acadn.com
 DOMAIN-SUFFIX,flxdns.com
 DOMAIN-SUFFIX,globalcdn.cn
 DOMAIN-SUFFIX,mcadn.cn
+DOMAIN-SUFFIX,tlgslb.cn
 DOMAIN-SUFFIX,tlgslb.com
-DOMAIN-SUFFIX,fastcdn.com.cn

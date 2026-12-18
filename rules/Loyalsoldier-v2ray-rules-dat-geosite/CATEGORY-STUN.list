@@ -2,6 +2,7 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/CATEGORY-STUN.LST
 # Source branch: lists
 # Generated automatically.
+DOMAIN-SUFFIX,metered.live
 DOMAIN,iphone-stun.strato-iphone.de
 DOMAIN,numb.viagenie.ca
 DOMAIN,relay.webwormhole.io
@@ -360,4 +361,3 @@ DOMAIN,stun2.l.google.com
 DOMAIN,stun3.l.google.com
 DOMAIN,stun4.l.google.com
 DOMAIN,stunserver.org
-DOMAIN-SUFFIX,metered.live

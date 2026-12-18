@@ -2,8 +2,9 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/VOLCENGINE.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,volcanoarkshare.com
-DOMAIN-SUFFIX,speedifyvolcaiv2.com
+DOMAIN-SUFFIX,ai-guardrail.com
+DOMAIN-SUFFIX,ai-guardrail.com.cn
+DOMAIN-SUFFIX,ai-kaleidoscope.com
 DOMAIN-SUFFIX,aigc-cloud.com
 DOMAIN-SUFFIX,aka815.net
 DOMAIN-SUFFIX,ark-doc-resources.cn
@@ -35,14 +36,15 @@ DOMAIN-SUFFIX,bytehouse.cn
 DOMAIN-SUFFIX,byteinspire.cn
 DOMAIN-SUFFIX,byteinspire.com
 DOMAIN-SUFFIX,byteplus-api-test.com
+DOMAIN-SUFFIX,byteplus-api-test.com.cn
+DOMAIN-SUFFIX,byteplus-api.com.cn
 DOMAIN-SUFFIX,byteplusapi-test.com
+DOMAIN-SUFFIX,byteplusapi-test.com.cn
+DOMAIN-SUFFIX,byteplusapi.com.cn
 DOMAIN-SUFFIX,bytepluses-test.com
+DOMAIN-SUFFIX,bytepluses.com.cn
 DOMAIN-SUFFIX,bytepluspcs-test.com
 DOMAIN-SUFFIX,bytertcmedia.com
-DOMAIN-SUFFIX,zvip.cn
-DOMAIN-SUFFIX,zml81.cn
-DOMAIN-SUFFIX,zjytxp.cn
-DOMAIN-SUFFIX,zjytxd.cn
 DOMAIN-SUFFIX,bytevdn-boe.com
 DOMAIN-SUFFIX,bytevdn.com
 DOMAIN-SUFFIX,cache4ever.com
@@ -67,9 +69,7 @@ DOMAIN-SUFFIX,flgff.cn
 DOMAIN-SUFFIX,hsz71.cn
 DOMAIN-SUFFIX,huoshanfake.com
 DOMAIN-SUFFIX,ibytepluses-test.com
-DOMAIN-SUFFIX,zebracdn.com
-DOMAIN-SUFFIX,ytxptz.cn
-DOMAIN-SUFFIX,ytxptd.cn
+DOMAIN-SUFFIX,ibytepluses.com.cn
 DOMAIN-SUFFIX,iccvlog.com
 DOMAIN-SUFFIX,ifeilian.cn
 DOMAIN-SUFFIX,ifeilian.com
@@ -90,7 +90,7 @@ DOMAIN-SUFFIX,multilingual-volc.com
 DOMAIN-SUFFIX,omini-shield.com
 DOMAIN-SUFFIX,openviking.net
 DOMAIN-SUFFIX,qingfuwu.cn
-DOMAIN-SUFFIX,ai-guardrail.com
+DOMAIN-SUFFIX,qingfuwu.com
 DOMAIN-SUFFIX,qingfuwuapi.cn
 DOMAIN-SUFFIX,qingfuwucdn.com
 DOMAIN-SUFFIX,sealsuite.com
@@ -98,7 +98,7 @@ DOMAIN-SUFFIX,sealsuite.net
 DOMAIN-SUFFIX,slbauto.com
 DOMAIN-SUFFIX,sms18.com
 DOMAIN-SUFFIX,speedifyvolcai.com
-DOMAIN-SUFFIX,volcapig.com
+DOMAIN-SUFFIX,speedifyvolcaiv2.com
 DOMAIN-SUFFIX,szacq.cn
 DOMAIN-SUFFIX,toutiaopan.com
 DOMAIN-SUFFIX,toutiaopanapi.com
@@ -108,7 +108,7 @@ DOMAIN-SUFFIX,v2ig.cn
 DOMAIN-SUFFIX,v2mg.cn
 DOMAIN-SUFFIX,v2xg.cn
 DOMAIN-SUFFIX,ve-imcloud.com
-DOMAIN-SUFFIX,xyf61.cn
+DOMAIN-SUFFIX,ve-omnishield.com.cn
 DOMAIN-SUFFIX,ve-trafficroute.com
 DOMAIN-SUFFIX,ve-trafficroute.net
 DOMAIN-SUFFIX,vecdnlb.com
@@ -125,7 +125,7 @@ DOMAIN-SUFFIX,vegtm.net
 DOMAIN-SUFFIX,veicplive.com
 DOMAIN-SUFFIX,veigagslb.com
 DOMAIN-SUFFIX,veigagslb.net
-DOMAIN-SUFFIX,volcapp.com
+DOMAIN-SUFFIX,vemarsdev.com
 DOMAIN-SUFFIX,vemarsstatic.com
 DOMAIN-SUFFIX,vemarsweb.com
 DOMAIN-SUFFIX,vertciot.com
@@ -140,9 +140,9 @@ DOMAIN-SUFFIX,volcadocean.com
 DOMAIN-SUFFIX,volcadvc.com
 DOMAIN-SUFFIX,volcalb.com
 DOMAIN-SUFFIX,volcanoaisearchshare.com
-DOMAIN-SUFFIX,qingfuwu.com
-DOMAIN-SUFFIX,ai-kaleidoscope.com
-DOMAIN-SUFFIX,vemarsdev.com
+DOMAIN-SUFFIX,volcanoarkshare.com
+DOMAIN-SUFFIX,volcapig.com
+DOMAIN-SUFFIX,volcapp.com
 DOMAIN-SUFFIX,volcappbuilder.com
 DOMAIN-SUFFIX,volcautovod.com
 DOMAIN-SUFFIX,volcbiz.com
@@ -165,6 +165,7 @@ DOMAIN-SUFFIX,volcdns.pub
 DOMAIN-SUFFIX,volcdsagslb.net
 DOMAIN-SUFFIX,volcdsalb.net
 DOMAIN-SUFFIX,volceapi.com
+DOMAIN-SUFFIX,volceapplog.com
 DOMAIN-SUFFIX,volcecr.com
 DOMAIN-SUFFIX,volcecw.com
 DOMAIN-SUFFIX,volcenginapi.com
@@ -272,12 +273,11 @@ DOMAIN-SUFFIX,writingo-editor.com
 DOMAIN-SUFFIX,writingo.net
 DOMAIN-SUFFIX,xck31.cn
 DOMAIN-SUFFIX,xflowedge.com
-DOMAIN-SUFFIX,ve-omnishield.com.cn
-DOMAIN-SUFFIX,ibytepluses.com.cn
-DOMAIN-SUFFIX,bytepluses.com.cn
-DOMAIN-SUFFIX,byteplusapi.com.cn
-DOMAIN-SUFFIX,byteplusapi-test.com.cn
-DOMAIN-SUFFIX,byteplus-api.com.cn
-DOMAIN-SUFFIX,byteplus-api-test.com.cn
-DOMAIN-SUFFIX,ai-guardrail.com.cn
-DOMAIN-SUFFIX,volceapplog.com
+DOMAIN-SUFFIX,xyf61.cn
+DOMAIN-SUFFIX,ytxptd.cn
+DOMAIN-SUFFIX,ytxptz.cn
+DOMAIN-SUFFIX,zebracdn.com
+DOMAIN-SUFFIX,zjytxd.cn
+DOMAIN-SUFFIX,zjytxp.cn
+DOMAIN-SUFFIX,zml81.cn
+DOMAIN-SUFFIX,zvip.cn

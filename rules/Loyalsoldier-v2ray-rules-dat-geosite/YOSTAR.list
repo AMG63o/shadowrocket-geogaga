@@ -2,12 +2,12 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/YOSTAR.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,yo-star.com
-DOMAIN-SUFFIX,yostar.net
-DOMAIN-SUFFIX,yostarplat.com
 DOMAIN-SUFFIX,stargazer-games.com
 DOMAIN-SUFFIX,stellasora.global
 DOMAIN-SUFFIX,stellasora.jp
-DOMAIN-SUFFIX,yostar.co.jp
+DOMAIN-SUFFIX,yo-star.com
 DOMAIN-SUFFIX,yostar-pictures.co.jp
 DOMAIN-SUFFIX,yostar.cn
+DOMAIN-SUFFIX,yostar.co.jp
+DOMAIN-SUFFIX,yostar.net
+DOMAIN-SUFFIX,yostarplat.com

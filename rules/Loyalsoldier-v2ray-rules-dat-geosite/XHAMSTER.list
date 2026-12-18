@@ -2,7 +2,7 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/XHAMSTER.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN,widgets.stripst.com
+DOMAIN-SUFFIX,collector.xhamster.com
 DOMAIN-SUFFIX,freexh.blog
 DOMAIN-SUFFIX,freexh.live
 DOMAIN-SUFFIX,netxh.blog
@@ -20,4 +20,4 @@ DOMAIN-SUFFIX,xhcdn.com
 DOMAIN-SUFFIX,xhnews.live
 DOMAIN-SUFFIX,xhpingcdn.com
 DOMAIN-SUFFIX,xhreal5.com
-DOMAIN-SUFFIX,collector.xhamster.com
+DOMAIN,widgets.stripst.com

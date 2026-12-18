@@ -2,7 +2,6 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/HULU.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN,hulu.playback.edge.bamgrid.com
 DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,callhulu.com
 DOMAIN-SUFFIX,findyourlimits.com
@@ -50,3 +49,4 @@ DOMAIN-SUFFIX,payhulu.com
 DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,thehulubraintrust.com
 DOMAIN-SUFFIX,wwwhuluplus.com
+DOMAIN,hulu.playback.edge.bamgrid.com

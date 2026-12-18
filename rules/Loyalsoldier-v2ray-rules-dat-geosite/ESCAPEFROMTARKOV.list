@@ -2,6 +2,6 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/ESCAPEFROMTARKOV.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,tarkov.com
 DOMAIN-SUFFIX,eft-store.com
 DOMAIN-SUFFIX,escapefromtarkov.com
+DOMAIN-SUFFIX,tarkov.com

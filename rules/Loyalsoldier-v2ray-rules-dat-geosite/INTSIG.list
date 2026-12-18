@@ -2,8 +2,8 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/INTSIG.LST
 # Source branch: lists
 # Generated automatically.
+DOMAIN-SUFFIX,camcard.com
+DOMAIN-SUFFIX,camscanner.com
 DOMAIN-SUFFIX,intsig.com
 DOMAIN-SUFFIX,intsig.net
-DOMAIN-SUFFIX,camscanner.com
-DOMAIN-SUFFIX,camcard.com
 DOMAIN-SUFFIX,qixin.com

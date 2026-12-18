@@ -2,8 +2,6 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/DROPBOX.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN,dropbox.zendesk.com
-DOMAIN,paper-attachments.s3.amazonaws.com
 DOMAIN-SUFFIX,addtodropbox.com
 DOMAIN-SUFFIX,dash.ai
 DOMAIN-SUFFIX,db.tt
@@ -27,3 +25,5 @@ DOMAIN-SUFFIX,dropboxusercontent.com
 DOMAIN-SUFFIX,getdropbox.com
 DOMAIN-SUFFIX,hellofax.com
 DOMAIN-SUFFIX,hellosign.com
+DOMAIN,dropbox.zendesk.com
+DOMAIN,paper-attachments.s3.amazonaws.com

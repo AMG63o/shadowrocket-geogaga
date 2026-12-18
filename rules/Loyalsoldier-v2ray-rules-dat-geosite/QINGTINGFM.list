@@ -2,12 +2,12 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/QINGTINGFM.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,qingting.fm
-DOMAIN-SUFFIX,qingtingfm.com
-DOMAIN-SUFFIX,qtfm.cn
 DOMAIN-SUFFIX,ad-cdn.qingting.fm
 DOMAIN-SUFFIX,ad-cdn.qtfm.cn
 DOMAIN-SUFFIX,ad.qingting.fm
 DOMAIN-SUFFIX,ad.qtfm.cn
 DOMAIN-SUFFIX,adlaunch.qingting.fm
 DOMAIN-SUFFIX,adlaunch.qtfm.cn
+DOMAIN-SUFFIX,qingting.fm
+DOMAIN-SUFFIX,qingtingfm.com
+DOMAIN-SUFFIX,qtfm.cn

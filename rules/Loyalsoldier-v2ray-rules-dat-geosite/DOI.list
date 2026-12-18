@@ -2,5 +2,5 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/DOI.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,doi.org
 DOMAIN-SUFFIX,doi.info
+DOMAIN-SUFFIX,doi.org

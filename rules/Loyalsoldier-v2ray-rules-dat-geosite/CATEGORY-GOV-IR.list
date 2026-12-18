@@ -2,11 +2,11 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/CATEGORY-GOV-IR.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,gov.ir
-DOMAIN-SUFFIX,mporg.ir
+DOMAIN-SUFFIX,adliran.ir
+DOMAIN-SUFFIX,agrieng.org
 DOMAIN-SUFFIX,bazresi.ir
 DOMAIN-SUFFIX,bia-judiciary.ir
-DOMAIN-SUFFIX,shora-gc.ir
+DOMAIN-SUFFIX,budget.imo.org.ir
 DOMAIN-SUFFIX,dadiran.ir
 DOMAIN-SUFFIX,dadsara.ir
 DOMAIN-SUFFIX,dadsetani.ir
@@ -16,12 +16,12 @@ DOMAIN-SUFFIX,doe.ir
 DOMAIN-SUFFIX,dolat.ir
 DOMAIN-SUFFIX,eadl.ir
 DOMAIN-SUFFIX,enamad.ir
-DOMAIN-SUFFIX,agrieng.org
+DOMAIN-SUFFIX,gov.ir
+DOMAIN-SUFFIX,hadafmandi.ir
 DOMAIN-SUFFIX,intamedia.ir
-DOMAIN-SUFFIX,adliran.ir
 DOMAIN-SUFFIX,irimo.ir
 DOMAIN-SUFFIX,moi.ir
-DOMAIN-SUFFIX,hadafmandi.ir
+DOMAIN-SUFFIX,mporg.ir
 DOMAIN-SUFFIX,parliran.ir
 DOMAIN-SUFFIX,post.ir
 DOMAIN-SUFFIX,president.ir
@@ -30,4 +30,4 @@ DOMAIN-SUFFIX,sahamedalat.ir
 DOMAIN-SUFFIX,samandehi.ir
 DOMAIN-SUFFIX,samanese.ir
 DOMAIN-SUFFIX,sccr.ir
-DOMAIN-SUFFIX,budget.imo.org.ir
+DOMAIN-SUFFIX,shora-gc.ir

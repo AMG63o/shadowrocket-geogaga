@@ -2,24 +2,6 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/MICROSOFT-DEV.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN,az764295.vo.msecnd.net
-DOMAIN,bingsettingssearch.trafficmanager.net
-DOMAIN,builds.dotnet.microsoft.com
-DOMAIN,default.exp-tas.com
-DOMAIN,developer.microsoft.com
-DOMAIN,dotnetcli.trafficmanager.net
-DOMAIN,dtlgalleryint.cloudapp.net
-DOMAIN,packages.microsoft.com
-DOMAIN,poshtestgallery.cloudapp.net
-DOMAIN,psg-int-centralus.cloudapp.net
-DOMAIN,psg-int-eastus.cloudapp.net
-DOMAIN,rink.hockeyapp.net
-DOMAIN,sundry-star-net-geo.trafficmanager.net
-DOMAIN,vscode-sync-insiders.trafficmanager.net
-DOMAIN,vscode-sync.trafficmanager.net
-DOMAIN,vscode.blob.core.windows.net
-DOMAIN,vscode.search.windows.net
-DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN-SUFFIX,adaptivecards.io
 DOMAIN-SUFFIX,api-extractor.com
 DOMAIN-SUFFIX,apisof.net
@@ -37,6 +19,8 @@ DOMAIN-SUFFIX,microbit.org
 DOMAIN-SUFFIX,microsoftadc.com
 DOMAIN-SUFFIX,microsoftgamestack.com
 DOMAIN-SUFFIX,microsoftiotinsiderlabs.com
+DOMAIN-SUFFIX,microsoftreactor.cn
+DOMAIN-SUFFIX,microsoftreactor.com.cn
 DOMAIN-SUFFIX,microsoftreactor.info
 DOMAIN-SUFFIX,microsoftreactor.net
 DOMAIN-SUFFIX,microsoftreactor.org
@@ -55,6 +39,7 @@ DOMAIN-SUFFIX,nugettest.org
 DOMAIN-SUFFIX,opentranslatorstothings.org
 DOMAIN-SUFFIX,poshtestgallery.com
 DOMAIN-SUFFIX,pwabuilder.com
+DOMAIN-SUFFIX,reactorms.com.cn
 DOMAIN-SUFFIX,sankie.net
 DOMAIN-SUFFIX,sqlserveronlinux.com
 DOMAIN-SUFFIX,timelinestoryteller.com
@@ -63,6 +48,7 @@ DOMAIN-SUFFIX,vfsforgit.com
 DOMAIN-SUFFIX,vfsforgit.org
 DOMAIN-SUFFIX,visualstudio-staging.com
 DOMAIN-SUFFIX,visualstudio.co
+DOMAIN-SUFFIX,visualstudio.co.uk
 DOMAIN-SUFFIX,visualstudio.com
 DOMAIN-SUFFIX,visualstudio.eu
 DOMAIN-SUFFIX,visualstudio.net
@@ -74,11 +60,25 @@ DOMAIN-SUFFIX,vscode.dev
 DOMAIN-SUFFIX,vscodeedu.app
 DOMAIN-SUFFIX,vscodeedu.com
 DOMAIN-SUFFIX,xamarin.com
-DOMAIN-SUFFIX,visualstudio.co.uk
-DOMAIN-SUFFIX,microsoftreactor.cn
-DOMAIN-SUFFIX,microsoftreactor.com.cn
-DOMAIN-SUFFIX,reactorms.com.cn
+DOMAIN,az764295.vo.msecnd.net
+DOMAIN,bingsettingssearch.trafficmanager.net
+DOMAIN,builds.dotnet.microsoft.com
 DOMAIN,dc.services.visualstudio.com
+DOMAIN,default.exp-tas.com
+DOMAIN,developer.microsoft.com
+DOMAIN,dotnetcli.trafficmanager.net
 DOMAIN,download.visualstudio.microsoft.com
+DOMAIN,dtlgalleryint.cloudapp.net
+DOMAIN,packages.microsoft.com
+DOMAIN,poshtestgallery.cloudapp.net
+DOMAIN,psg-int-centralus.cloudapp.net
+DOMAIN,psg-int-eastus.cloudapp.net
+DOMAIN,rink.hockeyapp.net
 DOMAIN,rt.services.visualstudio.com
+DOMAIN,sundry-star-net-geo.trafficmanager.net
+DOMAIN,vscode-sync-insiders.trafficmanager.net
+DOMAIN,vscode-sync.trafficmanager.net
+DOMAIN,vscode.blob.core.windows.net
 DOMAIN,vscode.download.prss.microsoft.com
+DOMAIN,vscode.search.windows.net
+DOMAIN,vsmarketplacebadge.apphb.com

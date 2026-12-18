@@ -2,7 +2,7 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/NIC-RU.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,nichost.ru
 DOMAIN-SUFFIX,nic.ru
+DOMAIN-SUFFIX,nichost.ru
 DOMAIN-SUFFIX,r01.ru
 DOMAIN-SUFFIX,sweb.ru

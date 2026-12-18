@@ -2,10 +2,10 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/EMBL.LST
 # Source branch: lists
 # Generated automatically.
+DOMAIN-SUFFIX,ebi.ac.uk
 DOMAIN-SUFFIX,embl-hamburg.de
 DOMAIN-SUFFIX,embl.de
 DOMAIN-SUFFIX,embl.fr
 DOMAIN-SUFFIX,embl.it
 DOMAIN-SUFFIX,embl.org
 DOMAIN-SUFFIX,emblstatic.net
-DOMAIN-SUFFIX,ebi.ac.uk

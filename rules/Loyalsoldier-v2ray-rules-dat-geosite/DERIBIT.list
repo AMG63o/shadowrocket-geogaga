@@ -2,5 +2,5 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/DERIBIT.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN,deribit.cdn.prismic.io
 DOMAIN-SUFFIX,deribit.com
+DOMAIN,deribit.cdn.prismic.io

@@ -2,7 +2,7 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/PUBG.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN,pubg1.battleye.com
 DOMAIN-SUFFIX,kraftonde.com
 DOMAIN-SUFFIX,playbattlegrounds.com
 DOMAIN-SUFFIX,pubg.com
+DOMAIN,pubg1.battleye.com

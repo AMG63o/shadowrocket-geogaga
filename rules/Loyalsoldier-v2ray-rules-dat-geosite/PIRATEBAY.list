@@ -2,7 +2,7 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/PIRATEBAY.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,pirates-forum.org
-DOMAIN-SUFFIX,torrindex.net
-DOMAIN-SUFFIX,thepiratebay.org
 DOMAIN-SUFFIX,apibay.org
+DOMAIN-SUFFIX,pirates-forum.org
+DOMAIN-SUFFIX,thepiratebay.org
+DOMAIN-SUFFIX,torrindex.net

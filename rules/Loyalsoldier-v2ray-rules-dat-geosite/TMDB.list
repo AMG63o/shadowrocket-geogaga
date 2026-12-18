@@ -2,7 +2,7 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/TMDB.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN,tmdb-image-prod.b-cdn.net
-DOMAIN,tmdb-web-image-prod.b-cdn.net
 DOMAIN-SUFFIX,themoviedb.org
 DOMAIN-SUFFIX,tmdb.org
+DOMAIN,tmdb-image-prod.b-cdn.net
+DOMAIN,tmdb-web-image-prod.b-cdn.net

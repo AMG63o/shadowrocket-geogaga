@@ -2,5 +2,5 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/OPENWEATHER.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,openweathermap.org
 DOMAIN-SUFFIX,openweather.co.uk
+DOMAIN-SUFFIX,openweathermap.org

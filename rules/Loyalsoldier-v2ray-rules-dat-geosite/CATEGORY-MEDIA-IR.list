@@ -2,7 +2,12 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/CATEGORY-MEDIA-IR.LST
 # Source branch: lists
 # Generated automatically.
+DOMAIN-SUFFIX,aparat.com
+DOMAIN-SUFFIX,aparatkids.com
+DOMAIN-SUFFIX,aparatsport.com
 DOMAIN-SUFFIX,cinematicket.org
+DOMAIN-SUFFIX,filimo.com
+DOMAIN-SUFFIX,filimo.school
 DOMAIN-SUFFIX,filmnet.ir
 DOMAIN-SUFFIX,irib.ir
 DOMAIN-SUFFIX,iribtv.ir
@@ -25,8 +30,3 @@ DOMAIN-SUFFIX,tmk.ir
 DOMAIN-SUFFIX,tv3.ir
 DOMAIN-SUFFIX,tv5.ir
 DOMAIN-SUFFIX,tv7.ir
-DOMAIN-SUFFIX,aparat.com
-DOMAIN-SUFFIX,aparatkids.com
-DOMAIN-SUFFIX,aparatsport.com
-DOMAIN-SUFFIX,filimo.com
-DOMAIN-SUFFIX,filimo.school

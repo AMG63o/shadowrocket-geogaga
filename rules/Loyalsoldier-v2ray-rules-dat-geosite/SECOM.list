@@ -2,6 +2,6 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/SECOM.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN-SUFFIX,secomtrust.net
-DOMAIN-SUFFIX,secom.co.jp
 DOMAIN-SUFFIX,managedpki.ne.jp
+DOMAIN-SUFFIX,secom.co.jp
+DOMAIN-SUFFIX,secomtrust.net

@@ -2,6 +2,6 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/MVIDEO.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN,mvideo.edna.io
 DOMAIN-SUFFIX,acmvid.com
 DOMAIN-SUFFIX,mvideo.ru
+DOMAIN,mvideo.edna.io

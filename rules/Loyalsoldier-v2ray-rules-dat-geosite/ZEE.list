@@ -2,7 +2,6 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/ZEE.LST
 # Source branch: lists
 # Generated automatically.
-DOMAIN,zeenews-fonts.s3.amazonaws.com
 DOMAIN-SUFFIX,bgr.in
 DOMAIN-SUFFIX,bollywoodlife.com
 DOMAIN-SUFFIX,careerfundas.com
@@ -24,3 +23,4 @@ DOMAIN-SUFFIX,zee.com
 DOMAIN-SUFFIX,zeebiz.com
 DOMAIN-SUFFIX,zeeentertainment.com
 DOMAIN-SUFFIX,zeenews.com
+DOMAIN,zeenews-fonts.s3.amazonaws.com
