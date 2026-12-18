@@ -16,7 +16,7 @@
     },
     "geogaga-client-flavor-geoip": {
       "files": 2,
-      "rules": 87570
+      "rules": 87569
     },
     "geogaga-client-flavor-geosite": {
       "files": 3,
@@ -32,7 +32,7 @@
     },
     "mansourjabin-cdn-ip-database-geoip": {
       "files": 22,
-      "rules": 14117
+      "rules": 14116
     },
     "runetfreedom-russia-v2ray-rules-dat-geoip": {
       "files": 267,
@@ -46,5 +46,5 @@
   "source_directories": 10,
   "generated_files": 3778,
   "nonempty_files": 3778,
-  "generated_rules": 7164790
+  "generated_rules": 7164788
 }
