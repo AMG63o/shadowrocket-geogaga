@@ -2,7 +2,7 @@
 # Source: bratishkadrugoimamysynishka/geogaga-client-flavor/DanielLavrushin-b4geoip-geoip/YT.LST
 # Source branch: lists
 # Generated automatically.
-IP-CIDR,5.57.96.0/21
+IP-CIDR,5.57.96.0/20
 IP-CIDR,5.102.72.0/24
 IP-CIDR,41.242.116.0/22
 IP-CIDR,77.143.87.0/24
@@ -33,7 +33,7 @@ IP-CIDR,104.28.231.165/32
 IP-CIDR,104.28.231.166/31
 IP-CIDR,104.28.231.168/31
 IP-CIDR,104.29.195.246/31
-IP-CIDR,109.122.176.0/21
+IP-CIDR,109.122.176.0/20
 IP-CIDR,139.26.0.0/17
 IP-CIDR,140.248.24.92/31
 IP-CIDR,140.248.41.92/31
