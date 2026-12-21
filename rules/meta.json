@@ -4,7 +4,7 @@
   "sources": {
     "DanielLavrushin-b4geoip-geoip": {
       "files": 311,
-      "rules": 1244221
+      "rules": 1244250
     },
     "Loyalsoldier-v2ray-rules-dat-geosite": {
       "files": 1570,
@@ -12,11 +12,11 @@
     },
     "PentiumB-CDN-RuleSet-geoip": {
       "files": 7,
-      "rules": 39528
+      "rules": 39534
     },
     "geogaga-client-flavor-geoip": {
       "files": 2,
-      "rules": 75144
+      "rules": 87588
     },
     "geogaga-client-flavor-geosite": {
       "files": 3,
@@ -24,7 +24,7 @@
     },
     "hydraponique-roscomvpn-geoip-geoip": {
       "files": 3,
-      "rules": 29216
+      "rules": 43509
     },
     "hydraponique-roscomvpn-geosite-geosite": {
       "files": 24,
@@ -36,15 +36,15 @@
     },
     "runetfreedom-russia-v2ray-rules-dat-geoip": {
       "files": 267,
-      "rules": 1220668
+      "rules": 1220667
     },
     "runetfreedom-russia-v2ray-rules-dat-geosite": {
       "files": 1573,
-      "rules": 3925706
+      "rules": 3925851
     }
   },
   "source_directories": 10,
   "generated_files": 3782,
   "nonempty_files": 3782,
-  "generated_rules": 7177435
+  "generated_rules": 7204351
 }
