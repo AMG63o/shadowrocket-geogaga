@@ -8,7 +8,7 @@
     },
     "Loyalsoldier-v2ray-rules-dat-geosite": {
       "files": 1570,
-      "rules": 548769
+      "rules": 549058
     },
     "PentiumB-CDN-RuleSet-geoip": {
       "files": 7,
@@ -16,7 +16,7 @@
     },
     "geogaga-client-flavor-geoip": {
       "files": 2,
-      "rules": 87533
+      "rules": 87534
     },
     "geogaga-client-flavor-geosite": {
       "files": 3,
@@ -32,7 +32,7 @@
     },
     "mansourjabin-cdn-ip-database-geoip": {
       "files": 22,
-      "rules": 14121
+      "rules": 14122
     },
     "runetfreedom-russia-v2ray-rules-dat-geoip": {
       "files": 267,
@@ -40,11 +40,11 @@
     },
     "runetfreedom-russia-v2ray-rules-dat-geosite": {
       "files": 1573,
-      "rules": 3926234
+      "rules": 3938388
     }
   },
   "source_directories": 10,
   "generated_files": 3782,
   "nonempty_files": 3782,
-  "generated_rules": 7204991
+  "generated_rules": 7217436
 }
