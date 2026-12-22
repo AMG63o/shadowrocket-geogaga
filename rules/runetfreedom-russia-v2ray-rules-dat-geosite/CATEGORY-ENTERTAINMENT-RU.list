@@ -13,7 +13,7 @@ DOMAIN-SUFFIX,24h.tv
 DOMAIN-SUFFIX,amediateka.ru
 DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,ivi.ru
-DOMAIN-SUFFIX,kinopoisk.ru
+DOMAIN-SUFFIX,rutube.ru
 DOMAIN-SUFFIX,ivicdn.tv
 DOMAIN-SUFFIX,premier.one
 DOMAIN-SUFFIX,smotreshka.tv
@@ -23,8 +23,12 @@ DOMAIN-SUFFIX,viju.ru
 DOMAIN-SUFFIX,kinorium.com
 DOMAIN-SUFFIX,cdnvideohub.com
 DOMAIN-SUFFIX,ivi.tv
-DOMAIN-SUFFIX,rutube.sport
+DOMAIN-SUFFIX,rutubelist.ru
 DOMAIN-SUFFIX,rtbcdn.ru
+DOMAIN-SUFFIX,rutube.sport
+DOMAIN-SUFFIX,kinopoisk.ru
+DOMAIN-SUFFIX,wink.ru
+DOMAIN-SUFFIX,wink.am
 DOMAIN-SUFFIX,okkoapi.tv
 DOMAIN-SUFFIX,playfamily.ru
 DOMAIN-SUFFIX,okko.sport
@@ -32,9 +36,5 @@ DOMAIN-SUFFIX,okko.tv
 DOMAIN-SUFFIX,restream-media.net
 DOMAIN-SUFFIX,restream.ru
 DOMAIN-SUFFIX,more.tv
-DOMAIN-SUFFIX,wink.am
-DOMAIN-SUFFIX,wink.ru
-DOMAIN-SUFFIX,rutube.ru
-DOMAIN-SUFFIX,rutubelist.ru
 DOMAIN-SUFFIX,kp.yandex.net
 DOMAIN-SUFFIX,kinopoisk-ru.clstorage.net
