@@ -40,11 +40,11 @@
     },
     "runetfreedom-russia-v2ray-rules-dat-geosite": {
       "files": 1573,
-      "rules": 3938388
+      "rules": 3938450
     }
   },
   "source_directories": 10,
   "generated_files": 3782,
   "nonempty_files": 3782,
-  "generated_rules": 7217436
+  "generated_rules": 7217498
 }
