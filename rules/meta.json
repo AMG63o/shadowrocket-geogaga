@@ -7,8 +7,8 @@
       "rules": 1253818
     },
     "Loyalsoldier-v2ray-rules-dat-geosite": {
-      "files": 1570,
-      "rules": 549342
+      "files": 1571,
+      "rules": 587338
     },
     "PentiumB-CDN-RuleSet-geoip": {
       "files": 7,
@@ -40,11 +40,11 @@
     },
     "runetfreedom-russia-v2ray-rules-dat-geosite": {
       "files": 1573,
-      "rules": 3968022
+      "rules": 3987369
     }
   },
   "source_directories": 10,
-  "generated_files": 3782,
-  "nonempty_files": 3782,
-  "generated_rules": 7266683
+  "generated_files": 3783,
+  "nonempty_files": 3783,
+  "generated_rules": 7324026
 }
