@@ -20,7 +20,7 @@
     },
     "geogaga-client-flavor-geosite": {
       "files": 3,
-      "rules": 77325
+      "rules": 76017
     },
     "hydraponique-roscomvpn-geoip-geoip": {
       "files": 3,
@@ -46,5 +46,5 @@
   "source_directories": 10,
   "generated_files": 3785,
   "nonempty_files": 3785,
-  "generated_rules": 7345461
+  "generated_rules": 7344153
 }
