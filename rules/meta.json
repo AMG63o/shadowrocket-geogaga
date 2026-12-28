@@ -8,7 +8,7 @@
     },
     "Loyalsoldier-v2ray-rules-dat-geosite": {
       "files": 1572,
-      "rules": 587403
+      "rules": 587882
     },
     "PentiumB-CDN-RuleSet-geoip": {
       "files": 7,
@@ -20,11 +20,7 @@
     },
     "geogaga-client-flavor-geosite": {
       "files": 3,
-      "rules": 76017
-    },
-    "hydraponique-roscomvpn-geoip-geoip": {
-      "files": 3,
-      "rules": 43351
+      "rules": 77325
     },
     "hydraponique-roscomvpn-geosite-geosite": {
       "files": 24,
@@ -32,7 +28,7 @@
     },
     "mansourjabin-cdn-ip-database-geoip": {
       "files": 22,
-      "rules": 14104
+      "rules": 14103
     },
     "runetfreedom-russia-v2ray-rules-dat-geoip": {
       "files": 267,
@@ -40,11 +36,11 @@
     },
     "runetfreedom-russia-v2ray-rules-dat-geosite": {
       "files": 1574,
-      "rules": 4008941
+      "rules": 4009180
     }
   },
-  "source_directories": 10,
-  "generated_files": 3785,
-  "nonempty_files": 3785,
-  "generated_rules": 7344153
+  "source_directories": 9,
+  "generated_files": 3782,
+  "nonempty_files": 3782,
+  "generated_rules": 7302827
 }
