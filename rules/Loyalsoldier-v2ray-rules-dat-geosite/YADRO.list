@@ -1,0 +1,7 @@
+# GeoGaGa -> Shadowrocket RULE-SET
+# Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/YADRO.LST
+# Source branch: lists
+# Generated automatically.
+DOMAIN-SUFFIX,yadro.com
+DOMAIN-SUFFIX,yadro.ru
+DOMAIN-SUFFIX,yadrocom.ru

@@ -1,0 +1,6 @@
+# GeoGaGa -> Shadowrocket RULE-SET
+# Source: bratishkadrugoimamysynishka/geogaga-client-flavor/Loyalsoldier-v2ray-rules-dat-geosite/MEDIASCOPE-RU.LST
+# Source branch: lists
+# Generated automatically.
+DOMAIN-SUFFIX,mediascope.net
+DOMAIN-SUFFIX,tns-counter.ru
