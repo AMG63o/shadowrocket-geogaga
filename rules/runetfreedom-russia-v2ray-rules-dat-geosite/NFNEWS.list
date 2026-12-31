@@ -1,0 +1,11 @@
+# GeoGaGa -> Shadowrocket RULE-SET
+# Source: bratishkadrugoimamysynishka/geogaga-client-flavor/runetfreedom-russia-v2ray-rules-dat-geosite/NFNEWS.LST
+# Source branch: lists
+# Generated automatically.
+DOMAIN-SUFFIX,nfnews.com
+DOMAIN-SUFFIX,southcn.com
+DOMAIN-SUFFIX,infzm.com
+DOMAIN-SUFFIX,nfpeople.com
+DOMAIN-SUFFIX,nfncb.cn
+DOMAIN-SUFFIX,nfzmy.com
+DOMAIN-SUFFIX,oeeee.com
